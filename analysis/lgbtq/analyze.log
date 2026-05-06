@@ -1,0 +1,106 @@
+2025-10-06 13:55:29,661  INFO  File logging -> /Users/finnborchers/Desktop/Code/Python Scraping/analysis/lgbtq/analyze.log
+2025-10-06 13:55:29,661  INFO  === Analyze #lgbtq ===
+2025-10-06 13:55:29,662  INFO  Loaded posts.json with 180 entries.
+2025-10-06 13:55:29,668  INFO  Saved descriptives: /Users/finnborchers/Desktop/Code/Python Scraping/analysis/lgbtq/summary.json
+2025-10-06 13:55:31,420  INFO  Collected 62753 documents (rows in meta: 62753).
+2025-10-06 13:55:31,463  INFO  Use pytorch device_name: mps
+2025-10-06 13:55:31,463  INFO  Load pretrained SentenceTransformer: paraphrase-multilingual-MiniLM-L12-v2
+2025-10-06 13:56:56,167  INFO  Topic modeling finished in 84.7s
+2025-10-06 13:56:56,247  INFO  Saved topic_info.csv and doc_topics.csv
+2025-10-06 13:56:56,465  INFO  Chromium init'ed with kwargs {}
+2025-10-06 13:56:56,466  INFO  Found chromium path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2025-10-06 13:56:56,466  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpq10gh62s.
+2025-10-06 13:56:56,467  INFO  Opening browser.
+2025-10-06 13:56:56,467  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpsegxpi6u.
+2025-10-06 13:56:56,468  INFO  Temporary directory at: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpsegxpi6u
+2025-10-06 13:56:57,892  INFO  Conforming 1 to file:///var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpq10gh62s/index.html
+2025-10-06 13:56:57,892  INFO  Waiting on all navigates
+2025-10-06 13:56:58,541  INFO  All navigates done, putting them all in queue.
+2025-10-06 13:56:58,542  INFO  Getting tab from queue (has 1)
+2025-10-06 13:56:58,542  INFO  Got 382B
+2025-10-06 13:56:58,542  INFO  Processing Topic_Word_Scores.png
+2025-10-06 13:56:58,542  INFO  Sending big command for Topic_Word_Scores.png.
+2025-10-06 13:56:58,796  INFO  Sent big command for Topic_Word_Scores.png.
+2025-10-06 13:56:58,800  INFO  Reloading tab 382B before return.
+2025-10-06 13:56:58,880  INFO  Putting tab 382B back (queue size: 0).
+2025-10-06 13:56:58,880  INFO  Waiting for all cleanups to finish.
+2025-10-06 13:56:58,880  INFO  Exiting Kaleido
+2025-10-06 13:56:58,880  INFO  Closing browser.
+2025-10-06 13:56:58,881  INFO  Closing browser.
+2025-10-06 13:56:58,882  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:56:58,882  INFO  shutil.rmtree worked.
+2025-10-06 13:56:58,882  INFO  Cancelling tasks.
+2025-10-06 13:56:58,882  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:56:58,965  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:56:58,965  INFO  shutil.rmtree worked.
+2025-10-06 13:56:58,965  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:56:58,965  INFO  shutil.rmtree worked.
+2025-10-06 13:56:58,965  INFO  Cancelling tasks.
+2025-10-06 13:56:58,965  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:56:58,975  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:56:58,975  INFO  shutil.rmtree worked.
+2025-10-06 13:57:01,697  INFO  Chromium init'ed with kwargs {}
+2025-10-06 13:57:01,698  INFO  Found chromium path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2025-10-06 13:57:01,698  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmps4pg_dk6.
+2025-10-06 13:57:01,698  INFO  Opening browser.
+2025-10-06 13:57:01,699  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmp_d_kss1k.
+2025-10-06 13:57:01,699  INFO  Temporary directory at: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmp_d_kss1k
+2025-10-06 13:57:02,210  INFO  Conforming 1 to file:///var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmps4pg_dk6/index.html
+2025-10-06 13:57:02,215  INFO  Waiting on all navigates
+2025-10-06 13:57:02,792  INFO  All navigates done, putting them all in queue.
+2025-10-06 13:57:02,792  INFO  Getting tab from queue (has 1)
+2025-10-06 13:57:02,792  INFO  Got 5BB2
+2025-10-06 13:57:02,793  INFO  Processing bIntertopic_Distance_Mapb.png
+2025-10-06 13:57:02,793  INFO  Sending big command for bIntertopic_Distance_Mapb.png.
+2025-10-06 13:57:03,083  INFO  Sent big command for bIntertopic_Distance_Mapb.png.
+2025-10-06 13:57:03,085  INFO  Reloading tab 5BB2 before return.
+2025-10-06 13:57:03,159  INFO  Putting tab 5BB2 back (queue size: 0).
+2025-10-06 13:57:03,159  INFO  Waiting for all cleanups to finish.
+2025-10-06 13:57:03,159  INFO  Exiting Kaleido
+2025-10-06 13:57:03,159  INFO  Closing browser.
+2025-10-06 13:57:03,160  INFO  Closing browser.
+2025-10-06 13:57:03,161  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:03,161  INFO  shutil.rmtree worked.
+2025-10-06 13:57:03,161  INFO  Cancelling tasks.
+2025-10-06 13:57:03,161  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:57:03,243  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:03,243  INFO  shutil.rmtree worked.
+2025-10-06 13:57:03,243  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:03,243  INFO  shutil.rmtree worked.
+2025-10-06 13:57:03,243  INFO  Cancelling tasks.
+2025-10-06 13:57:03,243  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:57:03,302  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:03,302  INFO  shutil.rmtree worked.
+2025-10-06 13:57:03,415  INFO  Chromium init'ed with kwargs {}
+2025-10-06 13:57:03,416  INFO  Found chromium path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2025-10-06 13:57:03,416  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpk8grp852.
+2025-10-06 13:57:03,416  INFO  Opening browser.
+2025-10-06 13:57:03,416  INFO  Temp directory created: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpj_trm0jn.
+2025-10-06 13:57:03,416  INFO  Temporary directory at: /var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpj_trm0jn
+2025-10-06 13:57:03,878  INFO  Conforming 1 to file:///var/folders/r4/y_vmb41j779d_hfd48t905jw0000gn/T/tmpk8grp852/index.html
+2025-10-06 13:57:03,883  INFO  Waiting on all navigates
+2025-10-06 13:57:04,463  INFO  All navigates done, putting them all in queue.
+2025-10-06 13:57:04,464  INFO  Getting tab from queue (has 1)
+2025-10-06 13:57:04,464  INFO  Got 83C8
+2025-10-06 13:57:04,464  INFO  Processing bHierarchical_Clusteringb.png
+2025-10-06 13:57:04,464  INFO  Sending big command for bHierarchical_Clusteringb.png.
+2025-10-06 13:57:06,710  INFO  Sent big command for bHierarchical_Clusteringb.png.
+2025-10-06 13:57:06,731  INFO  Reloading tab 83C8 before return.
+2025-10-06 13:57:06,828  INFO  Putting tab 83C8 back (queue size: 0).
+2025-10-06 13:57:06,828  INFO  Waiting for all cleanups to finish.
+2025-10-06 13:57:06,828  INFO  Exiting Kaleido
+2025-10-06 13:57:06,828  INFO  Closing browser.
+2025-10-06 13:57:06,829  INFO  Closing browser.
+2025-10-06 13:57:06,830  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:06,830  INFO  shutil.rmtree worked.
+2025-10-06 13:57:06,830  INFO  Cancelling tasks.
+2025-10-06 13:57:06,830  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:57:06,915  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:06,915  INFO  shutil.rmtree worked.
+2025-10-06 13:57:06,915  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:06,915  INFO  shutil.rmtree worked.
+2025-10-06 13:57:06,915  INFO  Cancelling tasks.
+2025-10-06 13:57:06,915  INFO  Exiting Kaleido/Choreo
+2025-10-06 13:57:06,917  INFO  Done. Outputs -> /Users/finnborchers/Desktop/Code/Python Scraping/analysis/lgbtq
+2025-10-06 13:57:07,327  INFO  TemporaryDirectory.cleanup() worked.
+2025-10-06 13:57:07,328  INFO  shutil.rmtree worked.
